@@ -1,12 +1,15 @@
 # Angad Sahni, MSc PhD
 
-**Data scientist working in digital mental health, NLP and computational modelling**
-
 [LinkedIn](https://www.linkedin.com/in/angad-sahni-ph-d-a6778157/) · [ORCID](https://orcid.org/0009-0005-1137-1207) · [Google Scholar](https://scholar.google.com/citations?view_op=search_authors&mauthors=Angad+Sahni) · [ResearchGate](https://www.researchgate.net/profile/Angad-Sahni-2)
 
 ## About
 
-I have a PhD in Neuroscience (Digital Mental Health) from the University of Reading, where I am an Honorary Postdoctoral Researcher. My research covers adolescent and young adult mental health, anhedonia, depression and reward processing, using computational modelling and ecological momentary assessment (EMA).
+- using rnn to model reward learning; performs better than hand-crafted q-learning models.<br>
+- chatbot platform ([eos - coming soon](https://eos-chat.github.io/coming-soon/) to enable efficacy testing for researchers.<br>
+- neurofeedback to target anhedonia (fMRI, EEG) sound interesting.<br>
+- neuro startups space - [angad9308 [at] gmail dot com](mailto:angad9308@gmail.com)<br>
+phd in neuroscience; currently an honorary postdoc. my research covers adolescent and young adult mental health, anhedonia, and depression and reward processing. 
+
 
 ## Projects
 
